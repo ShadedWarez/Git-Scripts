@@ -1,0 +1,27 @@
+proxychains4 apt install git -y
+proxychains4 git clone http://github.com/ShadedWarez/BasicScripts/ ./Scripts/
+chmod -R -v 777 ./Scripts/
+chmod -R -v 777 ./Scripts/.*
+mv -v ./Scripts/Repos/Sources/ ./Sources/
+chmod -R -v 777 ./Sources/
+rm -R -v ./Scripts/Repos/
+rm -R -v ./Scripts/.git/
+rm -R -v ./Scripts/.git*
+mv -v ./Scripts/Git-Linux/ ./Distros/
+chmod -R -v 777 ./Distros
+chmod -R -v 777 ./Distros/.*
+rm -R -v ./Distros/.git/
+rm -R -v ./Distros/.git*
+proxychains4 git clone http://github.com/trustedsec/social-engineer-toolkit /data/data/com.termux/files/usr/etc/opt/exploration/
+chmod -R -v 777 /data/data/com.termux/files/usr/etc/opt/exploration/social-engineering-toolkit/
+chmod -R -v 777 /data/data/com.termux/files/usr/etc/opt/exploration/
+chmod -R -v 777 /data/data/com.termux/files/usr/etc/opt/
+proxychains4 git clone https://github.com/ShadedWarez/Anti-Tracker ./
+chmod -R -v 777 ./Anti-Tracker/
+rm -R -v ./Anti-Tracker/.git/
+rm -R -v ./Anti-Tracker/.git*
+
+proxychains4 apt install pipx -y
+proxychains4 apt install pip -y
+proxychains4 apt install python3 -y
+
