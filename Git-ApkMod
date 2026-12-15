@@ -1,0 +1,2 @@
+proxychains4 git clone https://github.com/ShadedWarez/ApkMod ./ApkMod/
+chmod -R -v 777. /ApkMod/

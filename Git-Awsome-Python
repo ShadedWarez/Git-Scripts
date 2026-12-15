@@ -1,0 +1,2 @@
+proxychains4 git clone https://github.com/ShadedWarez/Awsome-Python/ ./
+chmod -R -v 777 /Awsome-Python/

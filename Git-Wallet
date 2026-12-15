@@ -1,0 +1,2 @@
+proxychains4 git clone https://github.com/ShadedWarez/Wallet ./
+chmod -R -v 777 ./Wallet/

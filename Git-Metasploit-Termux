@@ -1,0 +1,2 @@
+https://github.com/ShadedWarez/fdroid-repoproxychains4 git clone https://github.com/ShadedWarez/Metasploit_termux ./
+chmod -R -v 777 ./Metasploit_termux/

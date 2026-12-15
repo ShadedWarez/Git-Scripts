@@ -1,0 +1,2 @@
+proxychains4 git clone https://github.com/ShadedWarez/Termux2Linux ./
+chmod -R -v 777 ./Termux2Linux/

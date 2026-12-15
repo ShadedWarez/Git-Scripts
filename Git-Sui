@@ -1,0 +1,2 @@
+proxychains4 git clone https://github.com/ShadedWarez/Sui ./
+chmod -R -v 777 ./Sui/

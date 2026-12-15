@@ -1,0 +1,3 @@
+proxychaibs4 git clone https://github.com/ShadedWarez/fdroid-repo
+chmod -R -v 777  ./fdroid-repo/
+

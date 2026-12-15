@@ -1,0 +1,2 @@
+proxychains4 git clone https://github.com/ShadedWarez/Sigil ./
+chmod -R -v 777 ./Sigil/

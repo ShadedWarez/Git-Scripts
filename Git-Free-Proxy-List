@@ -1,0 +1,2 @@
+proxychains4 git clone https://github.com/ShadedWarez/free-proxy-list ./
+chmod -R -v 777 ./free-proxy-list

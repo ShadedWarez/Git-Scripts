@@ -1,0 +1,2 @@
+proxychains4 git clone https://github.com/ShadedWarez/Morphe-Manager-Android-7 ./Morphe4Android-7/
+chmod -R -v 777 ./Morphe4Android-7/

@@ -1,0 +1,10 @@
+proxychains4 git clone https://github.com/ShadedWarez/BasicScripts ./Scripts/
+chmod -R -v 777 ./Scripts/
+mv -v ./Scripts/Repos/Sources/ ./
+chmod -R -v 777 ./Sources/
+rm -R -v ./Scripts/Repos/
+rm -R -v ./Scripts/.git/
+rm -R -v ./Scripts/.git*
+mv -v ./Scripts/Git-Linux/ ./
+chmod -R -v 777 ./Git-Linux/
+
